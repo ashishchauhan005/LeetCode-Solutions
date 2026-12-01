@@ -1,7 +1,7 @@
 class Solution {
     public int nthUglyNumber(int n, int a, int b, int c) {
         long low = 1;
-        long high = 2_000_000_000L; // Guaranteed upper bound per constraints
+        long high = 2_000_000_000L; 
 
         long lcmAB = lcm(a, b);
         long lcmBC = lcm(b, c);
