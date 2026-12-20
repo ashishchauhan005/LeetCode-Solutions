@@ -3,8 +3,8 @@ class Solution {
         int n=nums.length;
         long ans=0;
         for(int i=0;i<n;i++){
-            long min=1000000000;
-            long max=-1000000000;
+            int min=Integer.MAX_VALUE;
+            int max=Integer.MIN_VALUE;
             for(int j=i;j<n;j++){
                 if(max<nums[j]){
                     max=nums[j];
@@ -12,7 +12,7 @@ class Solution {
                 if(min>nums[j]){
                     min=nums[j];
                 }
-                ans+=max-min;
+                ans+=(long)(max-min);
             }
         }
         return ans;
